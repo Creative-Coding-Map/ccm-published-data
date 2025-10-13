@@ -71,6 +71,18 @@
                 "https://en.wikipedia.org/wiki/Magnetometer"
             ]
         },
+        "Asciinema": {
+            "name": "asciinema",
+            "description": "asciinema (aka asciinema CLI or asciinema recorder) is a command-line tool for recording and live streaming terminal sessions.",
+            "tags": [
+                "application",
+                "text",
+                "command-line"
+            ],
+            "references": [
+                "https://github.com/asciinema/asciinema"
+            ]
+        },
         "OpenType": {
             "name": "OpenType",
             "description": "OpenType is a format for scalable computer fonts. Derived from TrueType, it retains TrueType's basic structure but adds many intricate data structures for describing typographic behavior.",
@@ -2546,10 +2558,33 @@
                 "OperatingSystem"
             ]
         },
+        "Ios": {
+            "name": "iOS",
+            "description": "iOS (formerly iPhone OS) is a mobile operating system created and developed by Apple for its iPhone line of smartphones.",
+            "references": [
+                "https://en.wikipedia.org/wiki/IOS"
+            ],
+            "isA": [
+                "OperatingSystem"
+            ]
+        },
         "OperatingSystem": {
             "name": "Operating System",
             "tags": [
                 "application"
+            ]
+        },
+        "Android": {
+            "name": "Android",
+            "description": "Android is an operating system based on a modified version of the Linux kernel and other open-source software, designed primarily for touchscreen-based mobile devices such as smartphones and tablet computers.",
+            "tags": [
+                "opensource"
+            ],
+            "references": [
+                "https://en.wikipedia.org/wiki/Android_(operating_system)"
+            ],
+            "isA": [
+                "OperatingSystem"
             ]
         },
         "Linux": {
@@ -3990,6 +4025,23 @@
                 "Python"
             ]
         },
+        "YoutubeDl": {
+            "name": "youtube-dl",
+            "description": "youtube-dl is a free and open source software tool for downloading video and audio from YouTube and over 1,000 other video hosting websites.",
+            "tags": [
+                "web",
+                "video",
+                "opensource",
+                "application",
+                "command-line"
+            ],
+            "references": [
+                "https://en.wikipedia.org/wiki/Youtube-dl"
+            ],
+            "techniques": [
+                "WebScraping"
+            ]
+        },
         "Egui": {
             "name": "egui",
             "description": "A simple, fast, and highly portable immediate mode GUI library for Rust.",
@@ -4140,9 +4192,9 @@
                 "CPP"
             ],
             "supports": [
-                "MacOS",
-                "Windows",
-                "Linux"
+                "Png",
+                "Jpg",
+                "Svg"
             ]
         },
         "OfxLua": {

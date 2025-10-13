@@ -102,6 +102,16 @@
                 "https://paulbourke.net/fractals/clifford/"
             ]
         },
+        "AsciiArt": {
+            "name": "ASCII art",
+            "description": "ASCII art is a graphic design technique that uses computers for presentation and consists of pictures pieced together from characters defined by the ASCII Standard.",
+            "tags": [
+                "text"
+            ],
+            "references": [
+                "https://en.wikipedia.org/wiki/ASCII_art"
+            ]
+        },
         "EditDistance": {
             "name": "Edit distance",
             "description": "Edit distance is a measure of similarity between two text strings, defined as the minimum number of insertions, deletions, or substitutions required to transform one string into the other.",
@@ -112,6 +122,26 @@
                 "https://en.wikipedia.org/wiki/Edit_distance"
             ]
         },
+        "VariableFont": {
+            "name": "Variable font",
+            "description": "A variable font is a font file that is able to store a continuous range of design variants. An entire typeface  can be stored in such a file, with an infinite number of fonts available to be sampled",
+            "tags": [
+                "typography"
+            ],
+            "references": [
+                "https://en.wikipedia.org/wiki/Variable_font"
+            ]
+        },
+        "TfIdf": {
+            "name": "tf-idf",
+            "description": "In information retrieval, tf–idf (term frequency–inverse document frequency) is a measure of importance of a word to a document in a collection or corpus, adjusted for the fact that some words appear more frequently in general.",
+            "tags": [
+                "text"
+            ],
+            "references": [
+                "https://en.wikipedia.org/wiki/Tf%E2%80%93idf"
+            ]
+        },
         "LevenshteinDistance": {
             "name": "Levenshtein distance",
             "description": "Levenshtein distance is a metric that measures the minimum number of single-character edits, including insertions, deletions, or substitutions, required to change one piece of text into another, enabling precise comparison and manipulation of string data.",
@@ -120,6 +150,16 @@
             ],
             "references": [
                 "https://en.wikipedia.org/wiki/Levenshtein_distance"
+            ]
+        },
+        "WordEmbedding": {
+            "name": "Word embedding",
+            "description": "In natural language processing, a word embedding is a representation of a word. The embedding is used in text analysis. Typically, the representation is a real-valued vector that encodes the meaning of the word in such a way that the words that are closer in the vector space are expected to be similar in meaning.",
+            "tags": [
+                "text"
+            ],
+            "references": [
+                "https://en.wikipedia.org/wiki/Word_embedding"
             ]
         },
         "ConwaysGameOfLife": {
@@ -138,7 +178,8 @@
             "description": "Regular expressions are sequences of characters that define search patterns within strings, based on formal language theory and automata, enabling efficient text processing and manipulation",
             "tags": [
                 "automata",
-                "language"
+                "language",
+                "text"
             ],
             "references": [
                 "https://en.wikipedia.org/wiki/Regular_expression"
@@ -822,6 +863,17 @@
             ],
             "references": [
                 "https://en.wikipedia.org/wiki/Box_blur"
+            ]
+        },
+        "WebScraping": {
+            "name": "WebScraping",
+            "description": "Web scraping, web harvesting, or web data extraction is data scraping used for extracting data from websites.",
+            "tags": [
+                "web",
+                "text"
+            ],
+            "references": [
+                "https://en.wikipedia.org/wiki/Web_scraping"
             ]
         },
         "SimplexNoise": {
