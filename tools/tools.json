@@ -4261,6 +4261,37 @@
             "techniques": [
                 "FFT"
             ]
+        },
+        "TiXL": {
+            "name": "TiXL",
+            "description": "A free software for generating visual effects and  motion graphics for installations, live performances, and VJing.",
+            "tags": [
+                "creative coding",
+                "opensource",
+                "node-based",
+                "application"
+            ],
+            "references": [
+                "https://tixl.app",
+                "https://github.com/tixl3d/tixl"
+            ],
+            "input": [
+                "Png",
+                "Svg",
+                "Jpg",
+                "Mp4"
+            ],
+            "output": [
+                "Png",
+                "Svg",
+                "Jpg",
+                "Mp4"
+            ],
+            "supports": [
+                "Windows",
+                "Osc",
+                "Midi"
+            ]
         }
     }
 }
