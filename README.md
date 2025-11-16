@@ -1,6 +1,6 @@
 # ccm-published-data
 
-This repository contains published data only. The automated publication process lives in [`ccm-tools`](https://github.com/Creative-Coding-Map/ccm-published-data/) and takes data from the [`ccm-domain`](https://github.com/Creative-Coding-Map/ccm-domain) and [`ccm-workflows`](https://github.com/Creative-Coding-Map/ccm-workflows) repositories.
+This repository contains published data only. The automated publication process lives in [`ccm-tools`](https://github.com/Creative-Coding-Map/ccm-tools/) and takes data from the [`ccm-domain`](https://github.com/Creative-Coding-Map/ccm-domain) and [`ccm-workflows`](https://github.com/Creative-Coding-Map/ccm-workflows) repositories.
 
 # Contribute
 
